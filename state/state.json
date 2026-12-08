@@ -16,13 +16,6 @@
  ],
  "iniciado": true,
  "w": {
-  "4944e4a609b8164f0c69": {
-   "disparos": 1,
-   "estables": 2,
-   "firma": "59f6eb270daa30825c50",
-   "pendiente": "59f6eb270daa30825c50",
-   "sin_datos": false
-  },
   "5023309deaa53dd72f19": {
    "disparos": 0,
    "estables": 0,
@@ -66,6 +59,13 @@
    "firma": "",
    "pendiente": "",
    "sin_datos": true
+  },
+  "d7a683445efc5fefc128": {
+   "disparos": 0,
+   "estables": 0,
+   "firma": "",
+   "pendiente": "",
+   "sin_datos": false
   },
   "d92b62a103cd5afd7507": {
    "disparos": 0,

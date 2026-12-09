@@ -18,9 +18,9 @@
  "iniciado": true,
  "w": {
   "244456c4b97027fa3cd8": {
-   "disparos": 0,
-   "estables": 1,
-   "firma": "",
+   "disparos": 1,
+   "estables": 2,
+   "firma": "e3f2041c89e80d398149",
    "pendiente": "e3f2041c89e80d398149",
    "sin_datos": true
   },

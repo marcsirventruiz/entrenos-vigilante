@@ -56,9 +56,9 @@
    "sin_datos": true
   },
   "c7c3318fa10952918fbf": {
-   "disparos": 0,
-   "estables": 1,
-   "firma": "",
+   "disparos": 1,
+   "estables": 2,
+   "firma": "aaa9e4ce890953ed83a8",
    "pendiente": "aaa9e4ce890953ed83a8",
    "sin_datos": false
   },

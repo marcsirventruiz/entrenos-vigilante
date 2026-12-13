@@ -20,12 +20,12 @@
  ],
  "iniciado": true,
  "w": {
-  "92101615e1283d1b86ad": {
+  "53c1f2e784097caef605": {
    "disparos": 0,
    "estables": 0,
    "firma": "",
    "pendiente": "",
-   "sin_datos": true
+   "sin_datos": false
   },
   "98552b7ee76c974bb049": {
    "disparos": 1,

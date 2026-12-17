@@ -24,9 +24,9 @@
  "w": {
   "28e7c71fea3b5c5e88aa": {
    "disparos": 0,
-   "estables": 0,
+   "estables": 1,
    "firma": "",
-   "pendiente": "",
+   "pendiente": "164c5b4ce8fa1339a7bc",
    "sin_datos": true
   },
   "b75d56daf33743d739cf": {

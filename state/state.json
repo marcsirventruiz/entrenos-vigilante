@@ -22,12 +22,12 @@
  ],
  "iniciado": true,
  "w": {
-  "28e7c71fea3b5c5e88aa": {
-   "disparos": 1,
-   "estables": 2,
-   "firma": "164c5b4ce8fa1339a7bc",
-   "pendiente": "164c5b4ce8fa1339a7bc",
-   "sin_datos": true
+  "7153bb07bac1265fdea8": {
+   "disparos": 0,
+   "estables": 0,
+   "firma": "",
+   "pendiente": "",
+   "sin_datos": false
   },
   "b75d56daf33743d739cf": {
    "disparos": 1,

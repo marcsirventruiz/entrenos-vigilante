@@ -42,8 +42,8 @@ PASADAS_ESTABLES = 2                 # valores iguales en 2 pasadas seguidas (~5
 MAX_DISPAROS_RECOVERY = 4
 CAMPOS_RECOVERY = ("hrv", "restingHR", "readiness", "sleepSecs", "sleepScore")
 RECOVERY_HASTA = dt.time(13, 0)
-FALLBACK_LABORABLE = dt.time(9, 15)   # lunes a viernes
-FALLBACK_FINDE = dt.time(10, 30)      # sábado y domingo
+FALLBACK_LABORABLE = dt.time(7, 45)   # lunes a viernes (sale a las 10:00 lun-mié)
+FALLBACK_FINDE = dt.time(9, 0)        # sábado y domingo
 
 # Qué cuenta como salida (los trayectos a la oficina son de 10-25' y 2-7 km)
 MIN_MOVING_S = 35 * 60

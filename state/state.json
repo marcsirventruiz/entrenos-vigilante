@@ -23,13 +23,6 @@
  ],
  "iniciado": true,
  "w": {
-  "9d715e00f9e75253c810": {
-   "disparos": 0,
-   "estables": 0,
-   "firma": "",
-   "pendiente": "",
-   "sin_datos": true
-  },
   "c19d2e888b9a1816520b": {
    "disparos": 1,
    "estables": 2,
@@ -63,6 +56,13 @@
    "estables": 2,
    "firma": "ab5db0aaa98209182592",
    "pendiente": "ab5db0aaa98209182592",
+   "sin_datos": false
+  },
+  "d6fddc261b16307d6cd0": {
+   "disparos": 0,
+   "estables": 0,
+   "firma": "",
+   "pendiente": "",
    "sin_datos": false
   },
   "d7a683445efc5fefc128": {
